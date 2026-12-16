@@ -1,9 +1,9 @@
 <p align="center"><img src="media/icon.png" width="80" alt="Whisp"></p>
 <h1 align="center">Whisp</h1>
 <p align="center">Find the words to join in. Come back to what the team decided.</p>
-<p align="center"><a href="https://github.com/kadrab/whisp-releases/releases/latest"><strong>Download the latest release</strong></a> · <a href="README.md">Türkçe</a> · <a href="https://github.com/kadrab/whisp-releases/releases">All releases</a></p>
+<p align="center"><a href="https://github.com/kadrab/whisp-releases/releases/latest"><strong>Download the latest release</strong></a> · <a href="README.md">Türkçe</a></p>
 
-Whisp is a desktop assistant for people who follow meetings in English and want support in Turkish. Read a live transcript, get a suggested way to contribute in English, then turn the conversation into a Turkish recap. You can search your meeting history on your own computer. The interface is primarily in Turkish.
+Whisp is a desktop assistant for people who follow meetings in English and want support in Turkish. Read a live transcript, get a suggested way to contribute in English, then turn the conversation into a Turkish recap. You can search your meeting history on your own computer.
 
 **Speech recognition, suggestions and summaries can all run on your computer** with Whisper and a local Ollama model.
 
@@ -21,11 +21,17 @@ Whisp is a desktop assistant for people who follow meetings in English and want 
 
 The Mac builds are ad-hoc signed and have not been notarized by Apple. The Windows installer is unsigned. Your operating system may block these files. Windows and Linux packages have not been run on their target operating systems.
 
+## Before your first meeting
+
+Whisp opens in Turkish. Go to **Ayarlar → Uygulama dili** (**Settings → App language**) to choose English, Spanish, German or Turkish. The panel, archive, guide and model library switch immediately. Whisp remembers your choice.
+
+Choose **Settings → Audio → Spoken language** separately to detect speech automatically or select one of the four languages. Changing the interface language leaves saved transcripts and assistant response instructions unchanged.
+
 ## During a meeting
 
-**Give the assistant some context.** Suppose your team is planning a customer portal launch. Use **Not ekle** to attach a Markdown brief with the goal, support capacity and questions you want to resolve. The assistant uses the brief and recent conversation to suggest what you could say next.
+**Give the assistant some context.** Suppose your team is planning a customer portal launch. Use **Attach notes** to add a Markdown file with the goal, support capacity and questions you want to resolve (UTF-8, up to 32 KB). Once you enable suggestions, the assistant uses the entire file and the recent conversation for each suggestion. Whisp clears the attachment when the meeting ends and leaves the original file on your computer.
 
-**Follow both sides.** Select **Başlat** to listen to your microphone. Enable **Sistem sesi** for the other side of the call. Each line has a timestamp and a channel label, **Sen** (you) or **Karşı taraf** (the other side). Whisp does not distinguish individual speakers on the same channel.
+**Follow both sides.** Whisp starts listening when you select **Start**. **System audio** is selected by default. Turn it off first if you only want the microphone. Each line has a timestamp and a channel label, **You** for your microphone or **Other side** for system audio. Whisp does not distinguish individual speakers on the same channel.
 
 **Join the conversation.** When someone asks whether the portal can launch for everyone on Friday, you might see this suggestion with a short explanation in Turkish.
 
@@ -33,7 +39,7 @@ The Mac builds are ad-hoc signed and have not been notarized by Apple. The Windo
 >
 > “Could we start with a smaller group and see how much support people need?”
 
-Select **Yeni öneri** for another idea. With system audio enabled, select **Bu toplantı için aç** for automatic suggestions. This permission resets for each meeting. Whisp never speaks or posts to the meeting on your behalf.
+Select **Enable → Enable for this meeting** to allow suggestions. Attaching notes alone leaves suggestions off. With notes attached and suggestions enabled, select **New suggestion** to get an idea even before anyone speaks. Keep system audio on for automatic suggestions. Permission resets when you end the meeting or change assistants. Whisp never speaks or posts to the meeting on your behalf.
 
 <p align="center"><img src="media/whisp-panel.png" width="500" alt="A sample meeting transcript, English suggestion and Turkish explanation"></p>
 
@@ -41,27 +47,27 @@ Select **Yeni öneri** for another idea. With system audio enabled, select **Bu 
 
 ### Turkish recaps and follow-up notes
 
-Select **Özet** on the main panel during a meeting or just after ending it in the same session. The assistant uses the transcript to summarize topics, questions, commitments and open issues in Turkish. The recap stays in your chat history.
+Select **Summary** on the main panel during a meeting or just after ending it in the same session. The assistant uses the transcript to summarize topics, questions, commitments and open issues in Turkish. The recap stays in your chat history.
 
 For example, you can ask a follow-up question.
 
 > Who agreed to do what by Friday? List tasks that still need an owner or a deadline separately.
 
-For automatic notes, enable **Ayarlar → Modeller → Toplantı notlarını otomatik oluştur**. When a meeting with at least four transcript segments ends, Whisp asks the selected assistant for English notes covering the summary, key points, decisions, action items and follow-ups. Whisp stores the notes locally with the meeting. This option is off by default. With Ollama selected, the assistant can also draw on up to three recent meeting summaries for context.
+For automatic notes, enable **Settings → Models → Create meeting notes automatically**. When a meeting with at least four transcript segments ends, Whisp asks the selected assistant for English notes covering the summary, key points, decisions, action items and follow-ups. Whisp stores the notes locally with the meeting. This option is off by default. With Ollama selected, the assistant can also draw on up to three recent meeting summaries for context.
 
 ### Find a previous conversation
 
-Select the clock icon to open **Toplantılar**. Whisp keeps **timestamped text transcripts of the last 50 meetings** on your computer. The archive does not store audio recordings. Chat history is kept separately.
+Select the clock icon to open **Meetings**. Whisp keeps **timestamped text transcripts of the last 50 meetings** on your computer. The archive does not store audio recordings. Chat history is kept separately.
 
 - **Search and filter.** Look up “pilot” across meeting titles and transcripts, then filter the selected meeting to show only the other side of the conversation.
-- **Ask about a quote.** Select a line or phrase and choose **Sohbete ekle**. Ask “Did they commit to a date, or was it a suggestion?” The quote is used when you send the question.
-- **Summarize an older meeting.** Selecting an archived meeting does not change which meeting the main **Özet** button summarizes. Choose **Dışa aktar** to save a `.txt` transcript with timestamps and speaker labels. Paste the relevant text into chat and ask for decisions and next steps. Split longer transcripts into sections to fit your model’s context window.
+- **Ask about a quote.** Select a line or phrase and choose **Add to chat**. Ask “Did they commit to a date, or was it a suggestion?” The quote is used when you send the question.
+- **Summarize an older meeting.** Selecting an archived meeting does not change which meeting the main **Summary** button summarizes. Choose **Export** to save a `.txt` transcript with timestamps and speaker labels. Paste the relevant text into chat and ask for decisions and next steps. Split longer transcripts into sections to fit your model’s context window.
 
 ## Local models and privacy
 
 | Choice | Where processing happens |
 | --- | --- |
-| **Whisper** | Speech is transcribed on your computer. Download a multilingual model under **Ayarlar → Modeller** for English and Turkish. Try a smaller model such as Base or choose Large v3 Turbo if your device can run it comfortably. |
+| **Whisper** | Speech is transcribed on your computer. Download a multilingual model under **Settings → Models** for English and Turkish. Try a smaller model such as Base or choose Large v3 Turbo if your device can run it comfortably. |
 | **Whisper + Ollama** | Choose an installed local Ollama chat model to keep transcription, suggestions, chat and summaries on your device. These features can work offline once the required models are installed. |
 | **Codex CLI, Claude CLI or an API** | Speech recognition stays local. Depending on the feature, the provider may receive transcript text, a brief, a quote or a screenshot. Recaps and automatic notes can send the entire meeting transcript. |
 

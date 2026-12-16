@@ -1,7 +1,7 @@
 <p align="center"><img src="media/icon.png" width="80" alt="Whisp"></p>
 <h1 align="center">Whisp</h1>
 <p align="center">Toplantıda söz alırken doğru kelimeleri bul. Sonrasında alınan kararlara geri dön.</p>
-<p align="center"><a href="https://github.com/kadrab/whisp-releases/releases/latest"><strong>Son sürümü indir</strong></a> · <a href="README.en.md">English</a> · <a href="https://github.com/kadrab/whisp-releases/releases">Tüm sürümler</a></p>
+<p align="center"><a href="https://github.com/kadrab/whisp-releases/releases/latest"><strong>Son sürümü indir</strong></a> · <a href="README.en.md">English</a></p>
 
 Whisp, İngilizce toplantıları takip etmene ve konuşmaya katılmana yardımcı olan bir masaüstü uygulaması. Konuşmayı anlık olarak yazıya çevirir. İstersen gündeme uygun bir fikir ve bunu İngilizce nasıl söyleyebileceğine dair bir örnek sunar. Toplantı bittiğinde aynı dökümden Türkçe özet alabilir, daha sonra konuşulanları kendi bilgisayarında arayabilirsin.
 
@@ -21,11 +21,17 @@ Whisp, İngilizce toplantıları takip etmene ve konuşmaya katılmana yardımc�
 
 macOS paketleri yerel olarak imzalandı ve Apple noter onayından geçmedi. Windows kurulum dosyası imzasız. İşletim sistemin açılışı engelleyebilir. Windows ve Linux paketleri kendi işletim sistemlerinde çalıştırılarak denenmedi.
 
+## İlk toplantıdan önce
+
+**Ayarlar → Uygulama dili** bölümünden Türkçe, İngilizce, İspanyolca veya Almanca seçebilirsin. Whisp ilk açılışta Türkçe gelir. Dil değiştiğinde panel, toplantı arşivi, rehber ve model kütüphanesi hemen güncellenir. Whisp bu seçimi hatırlar.
+
+Toplantının hangi dilde yapıldığını **Ayarlar → Ses → Konuşma dili** bölümünden ayrıca ayarlayabilirsin. Otomatik algılamayı seçebilir veya dört dilden birini belirleyebilirsin. Arayüz dilini değiştirmek kayıtlı dökümleri ve asistana verdiğin yanıt talimatlarını değiştirmez.
+
 ## Toplantı sırasında
 
-**Gündemi önceden paylaş.** Diyelim ki ekibinle yeni bir müşteri portalının açılış tarihini konuşacaksın. **Not ekle** ile hedeflerini, ekip kapasitesini ve cevap aradığın soruları içeren bir Markdown dosyası seç. Asistan, öneri hazırlarken bu notu ve konuşmanın son bölümünü birlikte kullanır.
+**Gündemi önceden paylaş.** Diyelim ki ekibinle yeni bir müşteri portalının açılış tarihini konuşacaksın. **Not dosyası ekle** ile hedeflerini, ekip kapasitesini ve sorularını içeren bir Markdown dosyası seç (UTF-8, en fazla 32 KB). Öneriler için izin verdiğinde asistan her öneride dosyanın tamamını ve son konuşmaları kullanır. Toplantı bitince Whisp eki kaldırır. Orijinal dosya bilgisayarında kalır.
 
-**Konuşmayı takip et.** **Başlat** ile mikrofonunu, **Sistem sesi** ile karşı tarafı döküme dahil et. Whisp, zaman damgalı satırları **Sen** ve **Karşı taraf** olarak ayırır. Aynı ses kanalındaki katılımcıları tek tek tanımaz.
+**Konuşmayı takip et.** İlk kurulumda **Sistem sesi** açık gelir. Sadece mikrofonunu kullanacaksan bu seçeneği kapat. Whisp, **Başlat** düğmesine bastığında dinlemeye başlar. Zaman damgalı satırlarda **Sen** mikrofonu, **Karşı taraf** sistem sesini gösterir. Aynı ses kanalındaki katılımcılar ayrı ayrı tanınmaz.
 
 **Söze nasıl gireceğine karar ver.** Karşı taraf “Portalı cuma günü tüm müşterilere açabilir miyiz?” diye sorduğunda şöyle bir öneri görebilirsin.
 
@@ -33,7 +39,7 @@ macOS paketleri yerel olarak imzalandı ve Apple noter onayından geçmedi. Wind
 >
 > “Could we start with a smaller group and see how much support people need?”
 
-**Yeni öneri** ile istediğin anda başka bir fikir isteyebilirsin. Sistem sesi açıkken **Bu toplantı için aç** seçeneğiyle otomatik önerileri etkinleştirebilirsin. Her yeni toplantıda bu izin sıfırlanır. Whisp senin yerine konuşmaz veya toplantı sohbetine mesaj göndermez.
+**Etkinleştir → Bu toplantı için aç** ile önerilere izin ver. Dosya eklemek tek başına önerileri açmaz. Gündem eklediysen **Yeni öneri** ile henüz kimse konuşmadan da fikir alabilirsin. Otomatik öneriler için sistem sesini açık tut. Toplantı bittiğinde veya asistanı değiştirdiğinde izin sıfırlanır. Whisp senin yerine konuşmaz veya toplantı sohbetine mesaj göndermez.
 
 <p align="center"><img src="media/whisp-panel.png" width="500" alt="Örnek bir görüşmenin canlı dökümü, İngilizce öneri ve Türkçe açıklama"></p>
 
