@@ -1,9 +1,11 @@
 <p align="center"><img src="media/icon.png" width="80" alt="Whisp"></p>
 <h1 align="center">Whisp</h1>
-<p align="center">Toplantıyı kendi dilinde takip et. İngilizce ne söyleyeceğine sen karar ver.</p>
+<p align="center">Toplantıda söz alırken doğru kelimeleri bul. Sonrasında alınan kararlara geri dön.</p>
 <p align="center"><a href="https://github.com/kadrab/whisp-releases/releases/latest"><strong>Son sürümü indir</strong></a> · <a href="README.en.md">English</a> · <a href="https://github.com/kadrab/whisp-releases/releases">Tüm sürümler</a></p>
 
-Whisp, konuşmayı bilgisayarında yazıya çevirir. İstersen toplantı öncesinde bir Markdown notu ekleyebilirsin. Toplantı sırasında seçtiğin asistan, konuşulanlara göre Türkçe bir fikir ve İngilizce bir ifade önerir. Whisp senin yerine konuşmaz ve toplantı sohbetine mesaj göndermez.
+Whisp, İngilizce toplantıları takip etmene ve konuşmaya katılmana yardımcı olan bir masaüstü uygulaması. Konuşmayı anlık olarak yazıya çevirir. İstersen gündeme uygun bir fikir ve bunu İngilizce nasıl söyleyebileceğine dair bir örnek sunar. Toplantı bittiğinde aynı dökümden Türkçe özet alabilir, daha sonra konuşulanları kendi bilgisayarında arayabilirsin.
+
+**Ses tanıma, öneriler ve özetler cihazında çalışabilir.** Bunun için yerel Whisper ve Ollama modellerini birlikte kullanabilirsin.
 
 ## Whisp 0.3.0
 
@@ -19,18 +21,55 @@ Whisp, konuşmayı bilgisayarında yazıya çevirir. İstersen toplantı öncesi
 
 macOS paketleri yerel olarak imzalandı ve Apple noter onayından geçmedi. Windows kurulum dosyası imzasız. İşletim sistemin açılışı engelleyebilir. Windows ve Linux paketleri kendi işletim sistemlerinde çalıştırılarak denenmedi.
 
-## İlk toplantın
+## Toplantı sırasında
 
-1. **Ayarlar → Modeller** bölümünden cihazına uygun bir Whisper modeli indir. Türkçe ve İngilizce için çok dilli bir model seç. Model dosyaları kurulum paketine dahil değildir.
-2. **Asistanını seç.** İlk seçenek Codex CLI. Claude CLI, yerel Ollama veya doğrudan API bağlantısı da kullanabilirsin. CLI kullanacaksan ilgili aracı ayrıca kurup kendi hesabınla oturum aç.
-3. **Başlat** ile dinlemeye geç. Karşı tarafı da yazıya çevirmek için sistem sesini aç. Diğer uygulamaların sesi de alınabilir. Kayıt ve paylaşım için gereken izinleri önceden al.
-4. **Not ekle** ile isteğe bağlı bir Markdown dosyası seç. Otomatik fikirler her toplantıda kapalı başlar. İstersen toplantıya özel olarak etkinleştir.
+**Gündemi önceden paylaş.** Diyelim ki ekibinle yeni bir müşteri portalının açılış tarihini konuşacaksın. **Not ekle** ile hedeflerini, ekip kapasitesini ve cevap aradığın soruları içeren bir Markdown dosyası seç. Asistan, öneri hazırlarken bu notu ve konuşmanın son bölümünü birlikte kullanır.
+
+**Konuşmayı takip et.** **Başlat** ile mikrofonunu, **Sistem sesi** ile karşı tarafı döküme dahil et. Whisp, zaman damgalı satırları **Sen** ve **Karşı taraf** olarak ayırır. Aynı ses kanalındaki katılımcıları tek tek tanımaz.
+
+**Söze nasıl gireceğine karar ver.** Karşı taraf “Portalı cuma günü tüm müşterilere açabilir miyiz?” diye sorduğunda şöyle bir öneri görebilirsin.
+
+> Önce küçük bir grupla başlayıp destek ihtiyacını ölçmeyi öner.
+>
+> “Could we start with a smaller group and see how much support people need?”
+
+**Yeni öneri** ile istediğin anda başka bir fikir isteyebilirsin. Sistem sesi açıkken **Bu toplantı için aç** seçeneğiyle otomatik önerileri etkinleştirebilirsin. Her yeni toplantıda bu izin sıfırlanır. Whisp senin yerine konuşmaz veya toplantı sohbetine mesaj göndermez.
 
 <p align="center"><img src="media/whisp-panel.png" width="500" alt="Örnek bir görüşmenin canlı dökümü, İngilizce öneri ve Türkçe açıklama"></p>
 
-## Gizlilik ve kaynak kodu
+## Toplantıdan sonra
 
-Ses tanıma yerel Whisper ile çalışır. Toplantı ve sohbet geçmişi bu bilgisayarda tutulur. Çevrimiçi bir asistan kullanırsan etkinleştirdiğin özelliğe bağlı olarak metin, toplantı notu veya ekran görüntüsü seçtiğin sağlayıcıya gönderilebilir. Whisp model dosyalarını indirirken internete bağlanır. Ekran paylaşımı korumasını kullanmadan önce toplantı uygulamanla dene.
+### Türkçe özet ve takip notları
+
+Ana paneldeki **Özet** düğmesi, devam eden veya aynı oturumda az önce bitirdiğin toplantının dökümünü kullanır. Asistan konuşulan konuları, soruları, verilen sözleri ve açık kalan noktaları Türkçe maddeler halinde toparlar. Yanıt sohbet geçmişinde kalır.
+
+Özetin ardından aynı sohbette daha ayrıntılı bir soru da sorabilirsin.
+
+> Cuma gününe kadar kim ne yapacak? Sorumlusu veya tarihi belli olmayan işleri ayrı listele.
+
+**Ayarlar → Modeller → Toplantı notlarını otomatik oluştur** seçeneğini açarsan, en az dört konuşma parçası olan bir toplantıyı bitirdiğinde Whisp seçili asistandan İngilizce notlar ister. Bu notlar kısa bir özet, önemli noktalar, kararlar, görevler ve takip konularını içerir. Whisp notları toplantı kaydıyla birlikte yerel olarak saklar. Bu seçenek başlangıçta kapalıdır. Ollama seçiliyken asistan, sonraki görüşmelerde son üç toplantı özetinden de yararlanabilir.
+
+### Geçmiş bir konuşmayı bulma
+
+Saat simgesinden **Toplantılar** penceresini aç. Whisp **son 50 toplantının zaman damgalı metin dökümünü** bilgisayarında tutar. Arşivde ses dosyası saklamaz. Sohbet geçmişi ayrı tutulur.
+
+- **Ara ve filtrele.** Örneğin “pilot” kelimesini tüm toplantı başlıklarında ve dökümlerinde ara. Seçtiğin görüşmede sadece karşı tarafın söylediklerini gösterebilirsin.
+- **Bir söze geri dön.** Bir satırı veya içindeki ifadeyi seçip **Sohbete ekle** düğmesine bas. “Bu cümlede kesin bir tarih verildi mi, yoksa bir öneri mi yapıldı?” diye sor. Alıntı, sorunu gönderdiğinde kullanılır.
+- **Eski bir toplantıyı özetle.** Arşivde bir toplantıyı seçmek ana paneldeki **Özet** düğmesinin hedefini değiştirmez. **Dışa aktar** ile dökümü zaman ve konuşmacı bilgileriyle `.txt` olarak kaydet. Özetlemek istediğin metni sohbete yapıştır ve “Bu dökümdeki kararları ve yapılacakları özetle” diye sor. Uzun dökümleri modelin kapasitesine göre bölümlere ayırabilirsin.
+
+## Yerel modeller ve gizlilik
+
+| Seçim | Nerede çalışır? |
+| --- | --- |
+| **Whisper** | Ses bilgisayarında metne çevrilir. **Ayarlar → Modeller** bölümünden Türkçe ve İngilizce için çok dilli bir model indir. Cihazına göre Base gibi küçük bir modelle başlayabilir veya Large v3 Turbo’yu deneyebilirsin. |
+| **Whisper + Ollama** | Bilgisayarında kurulu bir Ollama sohbet modeli seçtiğinde döküm, fikir üretimi, sohbet ve özetleme yerel çalışabilir. Gerekli modelleri önceden indirdiysen bu özellikleri internet olmadan kullanabilirsin. |
+| **Codex CLI, Claude CLI veya API** | Ses tanıma yerel kalır. Seçtiğin özelliğe göre ilgili konuşma metni, not, alıntı veya ekran görüntüsü sağlayıcıya gönderilebilir. Özet ve otomatik not istekleri toplantı dökümünün tamamını içerebilir. |
+
+İlk açılışta Codex CLI seçilidir. CLI araçları ve Ollama ayrıca kurulur. Çevrimiçi CLI kullanacaksan ilgili hesapla oturum aç. Whisper modelleri kurulum paketine dahil değildir. İlk indirme için internet gerekir.
+
+**Kayıtların nerede?** Whisp, dökümleri, toplantı notlarını, sohbetleri ve ayarları uygulamanın kullanıcı verisi klasöründeki `whisp-local.sqlite3` dosyasında saklar. Bu veritabanı şifreli değildir. Sistem sesi diğer uygulamaları da içerebilir. Kayıt ve paylaşım için gereken izinleri önceden al. Ekran paylaşımı korumasını toplantı uygulamanla dene.
+
+## Kaynak kodu ve lisans
 
 Whisp [GPL-3.0-or-later](LICENSE) lisanslıdır. [0.3.0 uygulama kaynak kodu ve derleme talimatları](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-source.zip) · [Lisans bildirimleri](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-licenses.zip)
 
