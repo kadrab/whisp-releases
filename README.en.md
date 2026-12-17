@@ -23,7 +23,11 @@ The Mac builds are ad-hoc signed and have not been notarized by Apple. The Windo
 
 ## Before your first meeting
 
-Whisp opens in Turkish. Go to **Ayarlar → Uygulama dili** (**Settings → App language**) to choose English, Spanish, German or Turkish. The panel, archive, guide and model library switch immediately. Whisp remembers your choice.
+**macOS permissions.** Move Whisp to Applications and open it from there. Return to Whisp after granting microphone and screen recording access. Whisp checks the permissions again. If access still appears unconfirmed, use **Show in Finder** to locate the running copy and check that it matches the one in System Settings. Reopen that copy if needed.
+
+**Nine-step tour.** Pick a language on the first card. Use the arrow keys to explore meeting history, audio controls, suggestions and notes without starting a recording. Press **Esc** or choose **Skip** to leave the tour. Select the **whisp.** logo at the top left to replay it.
+
+The default language is Turkish. Go to **Ayarlar → Uygulama dili** (**Settings → App language**) to choose English, Spanish, German or Turkish. The panel, archive, guide and model library switch immediately. Whisp remembers your choice.
 
 Choose **Settings → Audio → Spoken language** separately to detect speech automatically or select one of the four languages. Changing the interface language leaves saved transcripts and assistant response instructions unchanged.
 

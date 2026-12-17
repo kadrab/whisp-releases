@@ -23,6 +23,10 @@ macOS paketleri yerel olarak imzalandı ve Apple noter onayından geçmedi. Wind
 
 ## İlk toplantıdan önce
 
+**macOS izinleri.** Whisp’i Uygulamalar klasörüne taşı ve oradan aç. Mikrofon ve ekran kaydı izinlerini verdikten sonra Whisp’e dön. Uygulama izinleri yeniden kontrol eder. İzin açık olduğu hâlde Whisp erişimi doğrulayamıyorsa **Finder’da göster** ile çalışan kopyayı bul. Sistem Ayarları’nda izin verdiğin kopyayla aynı olduğundan emin ol. Gerekirse bu kopyayı kapatıp yeniden aç.
+
+**Dokuz adımlı tanıtım turu.** İlk kartta dilini seç. Ok tuşlarıyla arşivi, ses ayarlarını, önerileri ve toplantı notlarını keşfet. Tur kayıt başlatmaz. **Esc** veya **Atla** ile çıkabilirsin. Turu yeniden izlemek için sol üstteki **whisp.** logosuna tıkla.
+
 **Ayarlar → Uygulama dili** bölümünden Türkçe, İngilizce, İspanyolca veya Almanca seçebilirsin. Whisp ilk açılışta Türkçe gelir. Dil değiştiğinde panel, toplantı arşivi, rehber ve model kütüphanesi hemen güncellenir. Whisp bu seçimi hatırlar.
 
 Toplantının hangi dilde yapıldığını **Ayarlar → Ses → Konuşma dili** bölümünden ayrıca ayarlayabilirsin. Otomatik algılamayı seçebilir veya dört dilden birini belirleyebilirsin. Arayüz dilini değiştirmek kayıtlı dökümleri ve asistana verdiğin yanıt talimatlarını değiştirmez.
