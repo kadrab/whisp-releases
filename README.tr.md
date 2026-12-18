@@ -1,8 +1,8 @@
 # Whisp
 
-[English](README.md) · **Türkçe** · [Español](README.es.md) · [Deutsch](README.de.md)
+[English](README.md) · **Türkçe** · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 
-Whisp toplantıyı anlık olarak yazıya çevirir. Gündemine ve konuşulanlara göre Türkçe bir fikir ve bunu İngilizce nasıl söyleyebileceğine dair bir örnek sunar. Sonrasında Türkçe özet alabilir, geçmiş toplantılarda bir kararı arayabilirsin.
+Whisp toplantıları bilgisayarında yazıya çevirir. Canlı çeviriyi açarak konuşmayı istediğin dilde takip edebilir, öneriler ve özetler için ayrı bir dil seçebilirsin. Toplantı sonrasında kararları yerel arşivde arayabilirsin.
 
 **[Görsel kullanım rehberini aç →](guides/tr.md)**
 

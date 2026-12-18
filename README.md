@@ -1,12 +1,12 @@
 # Whisp
 
-**English** · [Türkçe](README.tr.md) · [Español](README.es.md) · [Deutsch](README.de.md)
+**English** · [Türkçe](README.tr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 
-Whisp transcribes meetings on your computer. It suggests ways to join the conversation in English, with explanations in Turkish. After the call, get a Turkish recap or search past meetings for the exact words someone used.
+Whisp transcribes your meetings on your computer and can show a translation below each new line. Choose a separate language for suggestions and summaries, then search your meeting history to check what the team agreed.
 
 **[Open the visual guide →](guides/en.md)**
 
-With Whisper and a local Ollama model installed, you can work offline. Online assistants receive the content of your requests.
+With Whisper and a local Ollama model installed, you can work offline. Online assistants receive the content needed for each request.
 
 ## Whisp 0.3.0
 

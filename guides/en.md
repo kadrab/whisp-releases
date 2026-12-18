@@ -1,88 +1,118 @@
 # Whisp visual guide
 
-**English** · [Türkçe](tr.md) · [Español](es.md) · [Deutsch](de.md)
+**English** · [Türkçe](tr.md) · [Español](es.md) · [Deutsch](de.md) · [Français](fr.md)
 
 [← Back to overview](../README.md) · **[Download PDF](https://raw.githubusercontent.com/kadrab/whisp-releases/main/guides/whisp-en.pdf)** · Whisp 0.3.0
 
-Follow an eight-step example from choosing a speech model to finding a decision in the archive.
+Follow a ten-step example from choosing a speech model to finding a decision in the archive.
 
-> The meeting, AI responses and hardware specifications are examples. Whisp suggests English phrases with Turkish explanations and writes the recap in Turkish, regardless of the interface language.
+> The meeting, AI responses and device specifications are examples. The team speaks English. Translations appear in Turkish, and the assistant uses each feature’s default language.
 
 Before you start, ask everyone for permission. Leave **System audio** on to include the other participants. It may also pick up sounds from other apps.
 
-## 1. Choose your language
+## 1. Choose your interface language
 
-Whisp opens in Turkish on first launch. Choose **English** on the first card, then select **Next** to explore the nine-step tour. The tour shows you around without starting a recording.
+Whisp opens in Turkish the first time. Choose **English** on the first card, then select **Next** to explore the nine-step tour. The tour shows you around without starting a recording.
 
-<img src="../media/en/01-tour.png" width="624" alt="The first of nine tour cards highlights Settings and offers four interface languages.">
+<img src="../media/en/01-tour.png" width="624" alt="The first of nine tour cards highlights Settings and shows the interface language selector.">
 
-Choose **Skip** or press **Esc** to leave the tour. Select the **W** at the top left to replay it.
+Choose **Skip** or press **Esc** to leave the tour. Click the **W** at the top left to replay it.
 
 ## 2. Download a Whisper model
 
-Go to **Settings → Models → Whisper models → Browse**. Choose **Small**, select a **Multilingual** variant, then click **Download & use**. Whisp checks the download and activates the model.
+Open **Settings → Models → Whisper models → Browse**. Select **Small**, choose a **Multilingual** variant and click **Download & use**. Whisp checks the file and activates the model.
 
-<img src="../media/en/02-whisper.png" width="616" alt="The Whisper library recommends Small for this example device, with the multilingual variant selected.">
+<img src="../media/en/02-whisper.png" width="616" alt="The Whisper library shows Small with a multilingual variant selected and the download button available.">
 
-Set the meeting language separately under **Settings → Audio → Spoken language**, or leave it on **Auto-detect**.
+Whisper automatically detects the language of your microphone and system audio. Models with .en in their names recognize English only.
 
 ## 3. Choose your assistant
 
-Whisp defaults to **Codex CLI**. To use **Ollama** as shown, install it separately and download a local chat model. Under **Settings → Models**, choose **Ollama**, pick your model and click **Select model**.
+Whisp starts with **Codex CLI**. To use **Ollama** as shown, install it separately and download a local chat model. Under **Settings → Models**, choose **Ollama**, pick your model and click **Select model**.
 
-<img src="../media/en/03-assistant.png" width="480" alt="The Models tab shows Ollama selected, two local models available and separate Fast and Smart model fields.">
+<img src="../media/en/03-assistant.png" width="480" alt="Ollama is selected in Models, with two local chat models and separate Fast and Smart settings.">
 
-You can also use the **Claude Code** CLI or connect an **API**. Whisper handles speech recognition independently of your assistant.
+You can also use **Claude Code** via its CLI or connect an **API**. The same assistant handles translations, suggestions and summaries.
 
-## 4. Label speakers on the call
+## 4. Set two language preferences
 
-Go to **Settings → Audio** and turn on **Speaker labels · pyannote**. Under that option, check **System audio** only and leave **Microphone** unchecked. Set **Performance** to **Automatic**.
+In **Settings → Audio → Languages**, set **Translation language** to **Turkish**. Leave **AI reply language** on **Automatic** and click **Done**. You’ll turn on translation during the meeting.
 
-<img src="../media/en/04-audio.png" width="452" alt="Audio settings with automatic performance and speaker labels enabled for system audio only.">
+<img src="../media/en/04-languages.png" width="480" alt="The Languages tab shows Turkish for live translations and Automatic for AI replies.">
 
-This labels speakers on the other side of the call. Your mic still appears as **You**. Click a speaker number in the transcript to add a name.
+Each list offers 100 languages. Choose them independently, or keep **Automatic** for replies to use each feature’s default.
 
-## 5. Give Whisp your meeting notes
+## 5. Label speakers on the call
 
-With permission, leave **System audio** on and click **Start**. Use **Attach notes** to choose [pilot.md](pilot.md). Select **Enable**, then **Enable for this meeting**. Your assistant receives the full file and recent speech as text with each suggestion request.
+Open **Settings → Audio → Transcript** and enable **Speaker labels · pyannote**. Under that option, check **System audio** only. Leave **Microphone** unchecked.
 
-<img src="../media/en/05-brief.png" width="624" alt="Whisp asks for permission to use pilot.md and recent conversation text with the local Ollama model.">
+<img src="../media/en/04-audio.png" width="480" alt="The Transcript tab shows speaker labels enabled for system audio only.">
+
+Whisp numbers the voices on the other side of the call. Click a number in the live transcript to add a name. Your microphone still appears as **You**.
+
+## 6. Share your agenda
+
+Click **Start**, then **Attach notes** and choose [pilot.md](pilot.md). Select **Enable**, then **Enable for this meeting**. The assistant receives the entire file and recent transcript text with each suggestion request.
+
+<img src="../media/en/05-brief.png" width="624" alt="Whisp asks permission to use pilot.md and recent transcript text for suggestions from Ollama.">
 
 Use a UTF-8 Markdown file up to 32 KB. Attaching it alone leaves suggestions off. Whisp clears the attachment when the meeting ends.
 
-## 6. Decide what to say next
+## 7. Turn on live translation
 
-Follow the **Live transcript** as the team plans a customer portal pilot. Whisp suggests an English question about reviewing support tickets on Monday and explains the idea in Turkish. Select **New suggestion** for another idea.
+In the live panel, click **Translate**. Check the language and assistant, then choose **Enable for this meeting**. Only new, finalized lines go to the assistant for translation.
 
-<img src="../media/en/06-live.png" width="624" alt="An English question about Monday’s support review and a Turkish explanation appear below the live transcript.">
+<img src="../media/en/05-consent.png" width="624" alt="The translation prompt shows Turkish as the target language and Ollama as the local assistant.">
 
-Adapt the phrasing to your own words. Whisp never speaks or posts to the meeting chat on your behalf.
+Translation and suggestions require separate permission. Translations disappear when you turn translation off or end the meeting. They stay out of the archive.
 
-## 7. Review what the team decided
+## 8. Decide what to say next
 
-Select **End**, then **Summary** to get a Turkish recap. In this example, the team will invite 20 customers to the portal on Friday. You’ll review support tickets on Monday and share what you find.
+In **Live transcript**, Turkish translations appear below the English lines. With **Automatic** replies, Whisp explains the idea in Turkish and suggests an English question about reviewing support tickets on Monday.
 
-<img src="../media/en/07-summary.png" width="624" alt="The Turkish recap lists the Friday invitations and your Monday follow-up on support tickets.">
+<img src="../media/en/06-live.png" width="624" alt="English conversation with Turkish translations, a Turkish explanation and a suggested English question about Monday’s support review.">
 
-The recap stays in your chat. Ask a follow-up question there to check who owns a task or which decisions are still open.
+Select **New suggestion** for another idea. Whisp leaves it to you to speak or post a message in the meeting.
 
-## 8. Find the original wording
+## 9. Review what the team decided
 
-Open **Meetings** from the clock icon and select **Customer portal pilot**. Search for “Friday” in the transcript on the right. Choose **Add to chat** to quote a line or **Export** to save the full transcript as a .txt file.
+Click **End**, then **Summary** in the same session. With **AI reply language** on **Automatic**, the recap is in Turkish. The team will invite 20 customers on Friday, and you’ll review support tickets on Monday.
 
-<img src="../media/en/08-archive.png" width="900" alt="The selected meeting shows two matches for Friday, with Add to chat beside a line and Export at the top.">
+<img src="../media/en/07-summary.png" width="624" alt="The Turkish recap lists Friday’s invitations to the customer portal and Monday’s review of support tickets.">
+
+The recap stays in your chat. Ask a follow-up question to check who owns a task or which decisions are still open.
+
+## 10. Find the original wording
+
+Click the clock to open **Meetings**. Select **Customer portal pilot** and search the transcript for “Friday” to see two matches. Click **Add to chat** to quote a line or **Export** to save the transcript as a .txt file.
+
+<img src="../media/en/08-archive.png" width="900" alt="The selected Customer portal pilot transcript shows two matches for Friday, with options to quote or export.">
 
 The assistant receives the quote when you send your question. Try asking, “Was Friday a suggestion or a firm commitment?”
 
+## More audio settings
+
+### Adjust performance
+
+In **Settings → Audio → Performance**, keep **Automatic** selected. If transcription falls behind, Whisp reduces previews first, then speaker analysis. Voice comparisons run on your device.
+
+<img src="../media/en/performance.png" width="480" alt="The Performance tab shows the automatic profile, preview settings and processor options.">
+
+### Control slide sharing
+
+In **Settings → Audio → Slides**, enable **Track slides** only with permission. When the screen changes, your assistant may receive a screenshot and recent transcript text. Adjust the frequency under **Check interval (ms)**.
+
+<img src="../media/en/slides.png" width="480" alt="The Slides tab shows the tracking switch and the interval between screen checks.">
+
 ## More about using Whisp
 
-### Where your meeting history lives
+### What stays on your computer
 
-Whisp keeps timestamped transcripts of your last 50 meetings on your computer. The unencrypted SQLite database whisp-local.sqlite3 also holds settings and a separate chat history. The meeting archive contains no audio recordings.
+Whisp stores timestamped transcripts of your last 50 meetings in whisp-local.sqlite3, an unencrypted database on your computer. Chats are separate. Only the original transcript goes into the archive and text exports. Whisp keeps translations in memory temporarily and stores no audio in the archive.
 
-### Automatic notes in English
+### Automatic meeting notes
 
-Turn on **Settings → Models → Create meeting notes automatically** to get English notes with decisions, tasks and follow-ups. Whisp requests them from your selected assistant when a meeting with at least four transcript segments ends. This option is off by default.
+Turn on **Settings → Models → Create meeting notes automatically**. When a meeting with at least four transcript segments ends, Whisp asks your assistant for notes on decisions, tasks and follow-ups. With **AI reply language** set to **Automatic**, these notes are in English. Choose a specific language to use it for both notes and summaries.
 
 ### Summarizing an older meeting
 
@@ -90,7 +120,7 @@ Turn on **Settings → Models → Create meeting notes automatically** to get En
 
 ### What your assistant receives
 
-With Whisper and a local Ollama model installed, transcription, suggestions and summaries can run offline. Online providers may receive transcript excerpts, attached notes or screenshots, depending on the feature. Summaries and automatic notes can send the full transcript. Get permission before transcribing or sharing a conversation.
+Whisper transcribes audio locally. With a local Ollama model, translation, suggestions and summaries can also run offline. An online assistant receives new finalized lines for live translation and the full attached agenda for suggestions. Summaries and automatic notes may send the entire transcript. Get permission before transcribing or sharing a conversation.
 
 ### Permissions on macOS
 

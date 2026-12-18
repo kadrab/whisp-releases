@@ -1,12 +1,12 @@
 # Whisp
 
-[English](README.md) · [Türkçe](README.tr.md) · **Español** · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · **Español** · [Deutsch](README.de.md) · [Français](README.fr.md)
 
-Whisp transcribe tus reuniones en directo y te sugiere frases en inglés con explicaciones en turco. Después puedes pedir un resumen en turco o buscar una frase en el historial que se guarda en tu ordenador.
+Whisp transcribe las reuniones en tu ordenador y puede mostrar una traducción debajo de cada frase. Elige otro idioma para las sugerencias y los resúmenes, y consulta el historial para comprobar qué acordó el equipo.
 
 **[Ver la guía visual →](guides/es.md)**
 
-Con Whisper y un modelo local de Ollama puedes trabajar sin conexión, mientras que los asistentes en línea reciben el contenido de tus solicitudes.
+Con Whisper y un modelo local de Ollama puedes trabajar sin conexión. Los asistentes en línea reciben el contenido de tus solicitudes.
 
 ## Whisp 0.3.0
 

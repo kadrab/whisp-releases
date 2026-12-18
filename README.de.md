@@ -1,12 +1,12 @@
 # Whisp
 
-[English](README.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · **Deutsch**
+[English](README.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · **Deutsch** · [Français](README.fr.md)
 
-Whisp schreibt dein Meeting live mit und schlägt dir vor, wie du dich auf Englisch einbringen kannst. Nach dem Gespräch kannst du dir die Beschlüsse auf Türkisch zusammenfassen lassen und einzelne Aussagen im Transkript nachlesen.
+Whisp schreibt dein Meeting live mit und zeigt die Übersetzung unter jeder neuen Zeile. Du kannst dir Formulierungen vorschlagen lassen, die Sprache der KI-Antworten separat wählen und später im Original nachlesen, was ihr vereinbart habt.
 
 **[Anleitung mit Bildern →](guides/de.md)**
 
-Mit Whisper und einem lokalen Ollama-Modell bleiben deine Daten auf dem Gerät, während Online-Assistenten die Inhalte deiner Anfragen erhalten.
+Whisper und ein lokales Ollama-Modell verarbeiten deine Gespräche auf dem Gerät. Bei Online-Assistenten erhält der Anbieter die Inhalte deiner Anfragen.
 
 ## Whisp 0.3.0
 
