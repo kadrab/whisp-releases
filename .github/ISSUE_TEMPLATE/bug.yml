@@ -1,0 +1,34 @@
+name: Report a problem
+description: Tell me what went wrong during setup, a meeting or a search.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Use made-up examples and omit recordings, transcripts, keys and raw logs. [Send a security report privately](https://github.com/kadrab/whisp-releases/security/advisories/new).
+  - type: input
+    id: environment
+    attributes:
+      label: Which Whisp version and operating system did you use?
+      placeholder: Whisp 0.3.0, macOS 15, Apple silicon
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Which audio source, model and languages were involved?
+      description: Skip this for installation problems. For translation issues, include the assistant too.
+      placeholder: Microphone, Whisper Small, English to Turkish, local Ollama
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I reproduce it?
+      description: Start with the last step that worked. Use a fictional example if you need one.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true

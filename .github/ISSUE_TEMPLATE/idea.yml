@@ -1,0 +1,19 @@
+name: Suggest an improvement
+description: Describe something you wish you could do in Whisp.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What were you trying to do?
+      description: Use a fictional example. Please leave out names, recordings and meeting text.
+      placeholder: I remember the phrase “Friday review” but I can’t remember which meeting it came from.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would have helped?
+      description: If you found a workaround, tell me what it involved.
+    validations:
+      required: true

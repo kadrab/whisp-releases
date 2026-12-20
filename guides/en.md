@@ -1,10 +1,10 @@
 # Whisp visual guide
 
-**English** · [Türkçe](tr.md) · [Español](es.md) · [Deutsch](de.md) · [Français](fr.md)
+**English** · [German](de.md) · [Spanish](es.md) · [French](fr.md) · [Turkish](tr.md)
 
 [← Back to overview](../README.md) · **[Download PDF](https://raw.githubusercontent.com/kadrab/whisp-releases/main/guides/whisp-en.pdf)** · Whisp 0.3.0
 
-Follow a ten-step example from choosing a speech model to finding a decision in the archive.
+Did the team agree to invite everyone on Friday, or just the first 20 customers? Follow this sample call from setup to the moment you check the original wording.
 
 > The meeting, AI responses and device specifications are examples. The team speaks English. Translations appear in Turkish, and the assistant uses each feature’s default language.
 
@@ -28,7 +28,7 @@ Whisper automatically detects the language of your microphone and system audio. 
 
 ## 3. Choose your assistant
 
-Whisp starts with **Codex CLI**. To use **Ollama** as shown, install it separately and download a local chat model. Under **Settings → Models**, choose **Ollama**, pick your model and click **Select model**.
+You can skip this step if you only want a transcript. Translation, suggestions and summaries need an assistant. Whisp starts with **Codex CLI** selected. To use **Ollama** as shown, install it separately and download a local chat model. Under **Settings → Models**, choose **Ollama**, pick your model and click **Select model**.
 
 <img src="../media/en/03-assistant.png" width="480" alt="Ollama is selected in Models, with two local chat models and separate Fast and Smart settings.">
 

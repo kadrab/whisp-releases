@@ -1,29 +1,46 @@
 # Whisp
 
-**English** · [Türkçe](README.tr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+Whisp transcribes meetings on your computer. If you’re listening in English but would rather read along in Turkish, Whisp can put a translation under each line. You can still ask for a suggested reply in English.
 
-Whisp transcribes your meetings on your computer and can show a translation below each new line. Choose a separate language for suggestions and summaries, then search your meeting history to check what the team agreed.
+**[Download](#download)** · [Walk through a sample meeting](guides/en.md) · [Report a problem](https://github.com/kadrab/whisp-releases/issues/new/choose)
 
-**[Open the visual guide →](guides/en.md)**
+<img src="media/en/06-live.png" width="460" alt="Sample meeting in Whisp. An English proposal to invite 20 customers on Friday appears with a Turkish translation and a suggested follow-up question in English.">
 
-With Whisper and a local Ollama model installed, you can work offline. Online assistants receive the content needed for each request.
+## Download
 
-## Whisp 0.3.0
+**Whisp 0.3.0** is free to use. You’ll download a speech model the first time you set it up. You don’t need a Whisp account or an AI provider to transcribe a meeting.
 
-| Platform | Download |
+| Your computer | Installer |
 | --- | --- |
-| macOS 13+ · Apple Silicon | [ZIP · arm64](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-macOS-arm64.zip) |
-| macOS 13+ · Intel | [ZIP · x64](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-macOS-x64.zip) |
-| Windows · x64 | [EXE](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-Windows-x64-Setup.exe) |
-| Linux · x64 | [AppImage](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-Linux-x64.AppImage) |
-| Debian / Ubuntu · amd64 | [DEB](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-Linux-amd64.deb) |
+| macOS 13 or later | [Apple silicon](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-macOS-arm64.zip) · [Intel](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-macOS-x64.zip) |
+| Windows, x64 | [Setup.exe](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-Windows-x64-Setup.exe) |
+| Linux, x64 | [AppImage](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-Linux-x64.AppImage) · [Debian / Ubuntu package](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-Linux-amd64.deb) |
 
-[SHA-256 checksums](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/SHA256SUMS.txt) · [Release notes](https://github.com/kadrab/whisp-releases/releases/tag/v0.3.0)
+The Mac builds are ad hoc signed and Apple hasn’t notarized them. The Windows installer is unsigned. Only the Apple silicon build has had a full desktop test. See the [release notes](https://github.com/kadrab/whisp-releases/releases/tag/v0.3.0) and [SHA-256 checksums](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/SHA256SUMS.txt).
 
-Apple has not notarized the macOS builds. The Windows installer is unsigned.
+## Try it on your own first
 
----
+1. Pick **English** on the first tour card. This build opens in Turkish on a fresh install.
+2. In **Settings → Models → Whisper models → Browse**, choose a multilingual model and click **Download & use**.
+3. Turn **System audio** off for this test. Click **Start** and say “Let’s invite 20 customers on Friday.” Click **End** when you see the sentence.
+4. Open **Meetings** with the clock icon and search for “Friday”. You can export the original transcript as a text file.
 
-[GPL-3.0-or-later](LICENSE) · [License notices](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-licenses.zip) · [Whisp-0.3.0-source.zip](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-source.zip)
+For live translation, choose an assistant and set **Translation language** and **AI reply language** separately in **Settings → Audio → Languages**. Start a new meeting and click **Translate**. You can leave suggestions off. [See the steps with screenshots](guides/en.md#3-choose-your-assistant).
 
-The older 0.3.0 source archive does not match the current installers.
+## What happens to your meeting?
+
+- **Audio and transcripts.** Whisper processes audio locally. Whisp saves the original text of your last 50 meetings in an unencrypted database on your computer. The archive doesn’t keep audio or live translations.
+- **Optional AI features.** You can run a local Ollama model offline after downloading the models. If you choose an online assistant, it receives the text it needs for each request. A summary may include the whole transcript. Slide tracking can send screenshots. Provider fees may apply.
+- **Other participants.** Ask before transcribing or sharing a conversation. System audio can pick up other apps too.
+
+## Help improve Whisp
+
+If a speaker label is wrong or captions fall behind, tell me what you tried and which model you used. A short, made-up example helps me reproduce it without seeing anyone’s meeting. [How to contribute](CONTRIBUTING.md) · [Report a security issue privately](SECURITY.md)
+
+The illustrated guide is also available in [German](guides/de.md), [Spanish](guides/es.md), [French](guides/fr.md) and [Turkish](guides/tr.md).
+
+## Source and license
+
+This repository hosts downloads and documentation. The [earlier 0.3.0 source archive](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-source.zip) predates the installers above. It does **not** contain all the code used to build them. GitHub’s automatic source archives contain this download repository.
+
+[GPL-3.0-or-later](LICENSE) · [Third-party notices](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-licenses.zip)
