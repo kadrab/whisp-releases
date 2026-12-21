@@ -1,6 +1,6 @@
 # Whisp visual guide
 
-**English** · [German](de.md) · [Spanish](es.md) · [French](fr.md) · [Turkish](tr.md)
+**English** · [Turkish](tr.md)
 
 [← Back to overview](../README.md) · **[Download PDF](https://raw.githubusercontent.com/kadrab/whisp-releases/main/guides/whisp-en.pdf)** · Whisp 0.3.0
 
@@ -50,45 +50,45 @@ Open **Settings → Audio → Transcript** and enable **Speaker labels · pyanno
 
 Whisp numbers the voices on the other side of the call. Click a number in the live transcript to add a name. Your microphone still appears as **You**.
 
-## 6. Share your agenda
+## 6. Prepare the meeting
 
-Click **Start**, then **Attach notes** and choose [pilot.md](pilot.md). Select **Enable**, then **Enable for this meeting**. The assistant receives the entire file and recent transcript text with each suggestion request.
+Ask everyone for permission first. Before you click **Start**, the panel shows **For this meeting**. In **Attach notes**, click **Choose file** and pick [pilot.md](pilot.md). Then turn on **Auto suggestions**. The text under the switch says what the assistant receives. Turning it on gives permission for this meeting.
 
-<img src="../media/en/05-brief.png" width="624" alt="Whisp asks permission to use pilot.md and recent transcript text for suggestions from Ollama.">
+<img src="../media/en/05-brief.png" width="624" alt="The screen before the meeting starts. pilot.md is attached, and Auto suggestions and System audio are on.">
 
-Use a UTF-8 Markdown file up to 32 KB. Attaching it alone leaves suggestions off. Whisp clears the attachment when the meeting ends.
+The assistant receives the entire file and recent transcript text with each suggestion request. Use a UTF-8 Markdown file up to 32 KB. When the meeting ends, Whisp removes the attachment and turns suggestions off.
 
 ## 7. Turn on live translation
 
-In the live panel, click **Translate**. Check the language and assistant, then choose **Enable for this meeting**. Only new, finalized lines go to the assistant for translation.
+On the same screen, turn on **Live translation**. Check the language and assistant, then choose **Enable for this meeting**. Only new, finalized lines go to the assistant for translation.
 
-<img src="../media/en/05-consent.png" width="624" alt="The translation prompt shows Turkish as the target language and Ollama as the local assistant.">
+<img src="../media/en/05-consent.png" width="624" alt="Under the Live translation switch, the prompt shows Turkish as the target language and Ollama as the local assistant.">
 
-Translation and suggestions require separate permission. Translations disappear when you turn translation off or end the meeting. They stay out of the archive.
+During the meeting, **Translate** in the top row does the same. Translation and suggestions require separate permission. Translations disappear when you turn translation off or end the meeting. They stay out of the archive.
 
 ## 8. Decide what to say next
 
-In **Live transcript**, Turkish translations appear below the English lines. With **Automatic** replies, Whisp explains the idea in Turkish and suggests an English question about reviewing support tickets on Monday.
+Click **Start**. The transcript fills most of the panel, with Turkish translations below the English lines. The card at the bottom shows the latest suggestion. With **Automatic** replies, Whisp explains the idea in Turkish and suggests an English question about reviewing support tickets on Monday.
 
-<img src="../media/en/06-live.png" width="624" alt="English conversation with Turkish translations, a Turkish explanation and a suggested English question about Monday’s support review.">
+<img src="../media/en/06-live.png" width="624" alt="English conversation with Turkish translations, and a card with a Turkish explanation and a suggested English question about Monday’s support review.">
 
-Select **New suggestion** for another idea. Whisp leaves it to you to speak or post a message in the meeting.
+Select **New suggestion** for another idea. The card shows one output at a time. Use its arrows to go back to earlier suggestions and answers. A long answer makes the card taller and leaves the last transcript lines in view. If it still doesn’t fit, the window extends to the bottom of the screen. **Collapse** shrinks the card to two lines. Whisp leaves it to you to speak or post a message in the meeting.
 
 ## 9. Review what the team decided
 
-Click **End**, then **Summary** in the same session. With **AI reply language** on **Automatic**, the recap is in Turkish. The team will invite 20 customers on Friday, and you’ll review support tickets on Monday.
+While the meeting runs, **Summarize so far** puts a recap in the card. When it’s over, click **End**. Open **Meetings** with the clock icon and choose **Generate with AI** on the **Summary** tab. The team will invite 20 customers on Friday, and you’ll review support tickets on Monday.
 
-<img src="../media/en/07-summary.png" width="624" alt="The Turkish recap lists Friday’s invitations to the customer portal and Monday’s review of support tickets.">
+<img src="../media/en/07-summary.png" width="900" alt="The Summary tab of the Meetings window lists the summary, key points, decisions and action items in Turkish.">
 
-The recap stays in your chat. Ask a follow-up question to check who owns a task or which decisions are still open.
+With **AI reply language** on **Automatic**, the summary is in Turkish. Meetings with a summary show **Summary ready** in the list. To save the summary as a PDF, use the **Export** menu.
 
 ## 10. Find the original wording
 
-Click the clock to open **Meetings**. Select **Customer portal pilot** and search the transcript for “Friday” to see two matches. Click **Add to chat** to quote a line or **Export** to save the transcript as a .txt file.
+**Meetings** opens on the **Transcript** tab. Select **Customer portal pilot** and search for “Friday” to see two matches. Hover over a line and click **Add to chat** to quote it.
 
-<img src="../media/en/08-archive.png" width="900" alt="The selected Customer portal pilot transcript shows two matches for Friday, with options to quote or export.">
+<img src="../media/en/08-archive.png" width="900" alt="The Transcript tab highlights both matches for Friday, with the Export menu and Add to chat.">
 
-The assistant receives the quote when you send your question. Try asking, “Was Friday a suggestion or a firm commitment?”
+The assistant receives the quote when you send your question. Use the menu next to the search box to show only your lines or only the other side. **Export → Full transcript** saves the original transcript as a .txt file without live translations. **Detach**, **Practice**, **Archive** and **Delete** are in the **…** menu at the top.
 
 ## More audio settings
 
@@ -116,7 +116,7 @@ Turn on **Settings → Models → Create meeting notes automatically**. When a m
 
 ### Summarizing an older meeting
 
-**Summary** uses the current meeting or the one you just ended in the same session. For an older meeting, open it in **Meetings**, select **Export** and paste the relevant text from the .txt file into chat. Ask for a recap or a list of decisions. Split long transcripts into sections if needed.
+Select the meeting in **Meetings** and click **Generate with AI** on the **Summary** tab. The assistant may receive the entire transcript. The summary is saved with the meeting, and **Regenerate** updates it. For a meeting that’s still running, use **Summarize so far** in the panel.
 
 ### What your assistant receives
 
@@ -128,7 +128,7 @@ Move Whisp to Applications and open it from there. Allow microphone and screen r
 
 ### Quitting Whisp
 
-Select **End** first so Whisp can finish transcribing the last few words. Click **×** at the top right or choose **Quit Whisp** from the menu to close the app. Choosing **Hide** keeps the meeting running.
+Select **End** first so Whisp can finish transcribing the last few words. To close the app, choose **Quit Whisp** from the **…** menu in the toolbar. Focus mode, opacity and the notes file are in the same menu. **Collapse panel** keeps the meeting running.
 
 ---
 

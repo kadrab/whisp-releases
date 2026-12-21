@@ -25,7 +25,7 @@ The Mac builds are ad hoc signed and Apple hasn’t notarized them. The Windows 
 3. Turn **System audio** off for this test. Click **Start** and say “Let’s invite 20 customers on Friday.” Click **End** when you see the sentence.
 4. Open **Meetings** with the clock icon and search for “Friday”. You can export the original transcript as a text file.
 
-For live translation, choose an assistant and set **Translation language** and **AI reply language** separately in **Settings → Audio → Languages**. Start a new meeting and click **Translate**. You can leave suggestions off. [See the steps with screenshots](guides/en.md#3-choose-your-assistant).
+For live translation, choose an assistant and set **Translation language** and **AI reply language** separately in **Settings → Audio → Languages**. Before you click **Start**, turn on **Live translation**. During a meeting, **Translate** does the same. You can leave suggestions off. [See the steps with screenshots](guides/en.md#3-choose-your-assistant).
 
 ## What happens to your meeting?
 
@@ -37,7 +37,7 @@ For live translation, choose an assistant and set **Translation language** and *
 
 If a speaker label is wrong or captions fall behind, tell me what you tried and which model you used. A short, made-up example helps me reproduce it without seeing anyone’s meeting. [How to contribute](CONTRIBUTING.md) · [Report a security issue privately](SECURITY.md)
 
-The illustrated guide is also available in [German](guides/de.md), [Spanish](guides/es.md), [French](guides/fr.md) and [Turkish](guides/tr.md).
+The illustrated guide is also available in [Turkish](guides/tr.md).
 
 ## Source and license
 

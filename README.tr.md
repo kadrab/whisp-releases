@@ -1,6 +1,6 @@
 # Whisp
 
-[English](README.md) · **Türkçe** · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+[English](README.md) · **Türkçe**
 
 Whisp toplantıları bilgisayarında yazıya çevirir. Canlı çeviriyi açarak konuşmayı istediğin dilde takip edebilir, öneriler ve özetler için ayrı bir dil seçebilirsin. Toplantı sonrasında kararları yerel arşivde arayabilirsin.
 

@@ -1,6 +1,6 @@
 # Whisp görsel kullanım rehberi
 
-[English](en.md) · **Türkçe** · [Español](es.md) · [Deutsch](de.md) · [Français](fr.md)
+[English](en.md) · **Türkçe**
 
 [← Ana sayfaya dön](../README.tr.md) · **[PDF olarak indir](https://raw.githubusercontent.com/kadrab/whisp-releases/main/guides/whisp-tr.pdf)** · Whisp 0.3.0
 
@@ -50,45 +50,45 @@ Whisper sesi yazıya çevirir. Önerileri ve özetleri seçtiğin asistan hazır
 
 Canlı dökümde bir numaraya tıklayıp isim verebilirsin. Aynı mikrofonu birkaç kişi kullanıyorsa **Mikrofon** seçeneğini de işaretle.
 
-## 6. Toplantı gündemini ekle
+## 6. Toplantıyı hazırla
 
-Katılımcılardan izin al. Ana panelde **Sistem sesi** açıkken **Başlat**’a bas. **Not dosyası ekle** ile [pilot.md](pilot.md) dosyasını seç. **Etkinleştir** ve ardından **Bu toplantı için aç** ile önerilere izin ver.
+Katılımcılardan izin al. **Başlat**’a basmadan önce panelde **Bu toplantı için** bölümü görünür. **Not dosyası ekle** satırında **Dosya seç** ile [pilot.md](pilot.md) dosyasını seç. Ardından **Otomatik öneri** anahtarını aç. Anahtarın altındaki metin asistanın ne alacağını yazar. Anahtarı açmak, bu toplantı için verdiğin izindir.
 
-<img src="../media/tr/05-brief.png" width="624" alt="Müşteri portalı toplantısına pilot.md eklenmiş. Öneriler için bu toplantıya özel onay isteniyor.">
+<img src="../media/tr/05-brief.png" width="624" alt="Başlamadan önce ekranı. pilot.md eklenmiş, Otomatik öneri ve Sistem sesi açık.">
 
-Her öneri isteğinde seçtiğin asistan dosyanın tamamını alır. En fazla 32 KB boyutunda, UTF-8 kodlu bir Markdown dosyası kullan. Toplantı bitince ek otomatik olarak kaldırılır.
+Her öneri isteğinde seçtiğin asistan dosyanın tamamını alır. En fazla 32 KB boyutunda, UTF-8 kodlu bir Markdown dosyası kullan. Toplantı bitince ek kaldırılır ve öneriler kapanır.
 
 ## 7. Canlı çeviriyi aç
 
-Panelde **Çeviri**’ye tıkla. Hedef dili ve asistanı kontrol et. **Bu toplantı için aç** ile onayla. Whisp yalnızca bundan sonra kesinleşen yeni satırları çeviri için asistana gönderir.
+Aynı ekranda **Canlı çeviri** anahtarını aç. Hedef dili ve asistanı kontrol et. **Bu toplantı için aç** ile onayla. Whisp yalnızca bundan sonra kesinleşen yeni satırları çeviri için asistana gönderir.
 
-<img src="../media/tr/05-consent.png" width="624" alt="Canlı çeviri için Ollama, Türkçe hedef dili ve toplantıya özel onay düğmesi.">
+<img src="../media/tr/05-consent.png" width="624" alt="Canlı çeviri anahtarının altında Ollama, Türkçe hedef dili ve toplantıya özel onay düğmesi.">
 
-Çeviri izni önerilerden bağımsızdır. **Çeviri**’ye yeniden basarsan çeviriler silinir. Özgün döküm devam eder.
+Toplantı sırasında üst satırdaki **Çeviri** düğmesi aynı işi görür. Çeviri izni önerilerden bağımsızdır. Çeviriyi kapatırsan çeviriler silinir. Özgün döküm devam eder.
 
 ## 8. Söz almadan önce fikir al
 
-İngilizce konuşmaların altında Türkçe çevirilerini takip et. **AI önerileri** bölümünde Whisp, pazartesi destek taleplerini birlikte incelemeyi öneriyor. İngilizce soruyu kendi sözlerine uyarlayabilirsin.
+**Başlat**’a bas. Döküm panelin büyük kısmını kaplar. İngilizce konuşmaların altında Türkçe çevirileri takip edersin. Alttaki kart en son öneriyi gösterir. Burada Whisp, pazartesi destek taleplerini birlikte incelemeyi öneriyor.
 
-<img src="../media/tr/06-live.png" width="624" alt="İngilizce döküm, her satırın Türkçe çevirisi ve pazartesi günü için önerilen İngilizce soru.">
+<img src="../media/tr/06-live.png" width="624" alt="İngilizce döküm, her satırın Türkçe çevirisi ve altta pazartesi için önerilen İngilizce soru.">
 
-Farklı bir fikir için **Yeni öneri**’ye bas. Gündem eklediysen ilk konuşmadan önce de öneri alabilirsin. Whisp öneriyi toplantıya sesli olarak iletmez.
+Farklı bir fikir için **Yeni öneri**’ye bas. Kart her seferinde tek bir çıktı gösterir. Önceki öneri ve cevaplara kartın oklarıyla dönebilirsin. Uzun bir cevapta kart büyür, döküm son satırlarına iner. Gerekirse pencere ekranın altına kadar uzar. **Küçült** kartı iki satıra indirir. Whisp öneriyi toplantıya sesli olarak iletmez.
 
 ## 9. Kararları özetle
 
-**Bitir**’e bas, ardından Whisp’i kapatmadan **Özet**’i seç. Örnekte cuma günü 20 müşteriye davet gönderilecek. Pazartesi destek taleplerini inceleyip sonuçları ekiple paylaşmayı sen üstlendin.
+Toplantı sürerken **Şimdiye kadar özetle** o ana kadar konuşulanları karta getirir. Toplantı bitince **Bitir**’e bas. Saat simgesinden **Toplantılar**’ı aç, **Özet** sekmesinde **Yapay zekâyla oluştur**’u seç. Örnekte cuma günü 20 müşteri davet edilecek. Pazartesi destek taleplerini inceleyip sonuçları paylaşmayı sen üstlendin.
 
-<img src="../media/tr/07-summary.png" width="624" alt="Sohbette cuma günkü davet kararını ve pazartesi yapılacak işi gösteren Türkçe özet.">
+<img src="../media/tr/07-summary.png" width="900" alt="Toplantılar penceresinin Özet sekmesinde özet, önemli noktalar, kararlar ve yapılacaklar.">
 
-**AI yanıt dili** otomatikken özet Türkçe gelir. Özet sohbet geçmişinde kalır. Aynı sohbette “Hangi işlerin sorumlusu henüz belli değil?” diye sorabilirsin.
+**AI yanıt dili** otomatikken özet Türkçe gelir. Özeti hazır olan toplantılar listede **Özet hazır** etiketiyle görünür. Özeti **Dışa aktar** menüsünden PDF olarak kaydedebilirsin.
 
 ## 10. Kararın geçtiği cümleyi bul
 
-Saat simgesinden **Toplantılar**’ı aç. Müşteri portalı toplantısını seçip dökümde **Friday** ara. İki sonuçtan ilki öneri, ikincisi karar. İlgili satırı **Sohbete ekle** ile alıntılayabilirsin.
+**Toplantılar** penceresi **Döküm** sekmesiyle açılır. Müşteri portalı toplantısını seçip dökümde **Friday** ara. İki sonuçtan ilki öneri, ikincisi karar. Bir satırın üzerine gelip **Sohbete ekle** ile alıntılayabilirsin.
 
-<img src="../media/tr/08-archive.png" width="900" alt="Arşivde Friday sözcüğünün geçtiği iki satır vurgulanmış. Sohbete ekle ve Dışa aktar işlemleri görünüyor.">
+<img src="../media/tr/08-archive.png" width="900" alt="Döküm sekmesinde Friday sözcüğünün geçtiği iki satır vurgulanmış. Dışa aktar menüsü ve Sohbete ekle görünüyor.">
 
-Soruyu gönderdiğinde alıntı da asistana gider. **Dışa aktar** ile özgün dökümü .txt dosyasına kaydedebilirsin. Canlı çeviriler bu dosyada yer almaz.
+Soruyu gönderdiğinde alıntı da asistana gider. Yanındaki menüyle yalnızca kendi satırlarını ya da karşı tarafı gösterebilirsin. **Dışa aktar → Tüm döküm** özgün dökümü .txt dosyasına kaydeder. Canlı çeviriler bu dosyada yer almaz. **Ayır**, **Pratik**, **Arşivle** ve **Sil** başlıktaki **…** menüsündedir.
 
 ## Diğer ses ayarları
 
@@ -116,7 +116,7 @@ Whisp son 50 toplantının zaman damgalı metin dökümünü bilgisayarındaki �
 
 ### Eski bir toplantıyı nasıl özetlerim?
 
-**Özet** düğmesi devam eden veya aynı oturumda az önce bitirdiğin toplantıyı kullanır. Daha eskisi için arşivde **Dışa aktar**’ı seç. Metin dosyasının içeriğini sohbete yapıştırıp özet iste. Uzun dökümleri parçalara bölebilirsin.
+**Toplantılar**’da toplantıyı seç. **Özet** sekmesinde **Yapay zekâyla oluştur**’a bas. Asistan dökümün tamamını alabilir. Özet toplantıyla birlikte saklanır, **Yeniden oluştur** ile güncelleyebilirsin. Devam eden toplantı için paneldeki **Şimdiye kadar özetle**’yi kullan.
 
 ### Asistan hangi verileri alıyor?
 
@@ -128,7 +128,7 @@ Whisp’i Uygulamalar’a taşıyıp oradan aç. Mikrofon ve ekran kaydı izinle
 
 ### Dinlemeyi nasıl durdururum?
 
-Son sözlerin de işlenmesi için önce **Bitir**’e bas. **Gizle** dinlemeyi sürdürür. Uygulamadan çıkmak için sağ üstteki **×** düğmesini veya **…** menüsündeki **Whisp’ten çık** seçeneğini kullan.
+Son sözlerin de işlenmesi için önce **Bitir**’e bas. **Paneli daralt** dinlemeyi sürdürür. Uygulamadan çıkmak için araç çubuğundaki **…** menüsünden **Whisp’ten çık**’ı seç. Odak modu, saydamlık ve not dosyası da bu menüdedir.
 
 ---
 
