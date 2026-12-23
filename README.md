@@ -8,19 +8,19 @@ Whisp transcribes meetings on your computer. If you’re listening in English bu
 
 ## Download
 
-**Whisp 0.3.0** is free to use. You’ll download a speech model the first time you set it up. You don’t need a Whisp account or an AI provider to transcribe a meeting.
+**Whisp 0.4.0** is free to use. You’ll download a speech model the first time you set it up. You don’t need a Whisp account or an AI provider to transcribe a meeting.
 
 | Your computer | Installer |
 | --- | --- |
-| macOS 13 or later | [Apple silicon](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-macOS-arm64.zip) · [Intel](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-macOS-x64.zip) |
-| Windows, x64 | [Setup.exe](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-Windows-x64-Setup.exe) |
-| Linux, x64 | [AppImage](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-Linux-x64.AppImage) · [Debian / Ubuntu package](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-Linux-amd64.deb) |
+| macOS 13 or later | [Apple silicon](https://github.com/kadrab/whisp-releases/releases/download/v0.4.0/Whisp-0.4.0-macOS-arm64.zip) · [Intel](https://github.com/kadrab/whisp-releases/releases/download/v0.4.0/Whisp-0.4.0-macOS-x64.zip) |
+| Windows, x64 | [Setup.exe](https://github.com/kadrab/whisp-releases/releases/download/v0.4.0/Whisp-0.4.0-Windows-x64-Setup.exe) |
+| Linux, x64 | [AppImage](https://github.com/kadrab/whisp-releases/releases/download/v0.4.0/Whisp-0.4.0-Linux-x64.AppImage) · [Debian / Ubuntu package](https://github.com/kadrab/whisp-releases/releases/download/v0.4.0/Whisp-0.4.0-Linux-amd64.deb) |
 
-The Mac builds are ad hoc signed and Apple hasn’t notarized them. The Windows installer is unsigned. Only the Apple silicon build has had a full desktop test. See the [release notes](https://github.com/kadrab/whisp-releases/releases/tag/v0.3.0) and [SHA-256 checksums](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/SHA256SUMS.txt).
+The Mac builds are ad hoc signed and Apple hasn’t notarized them. The Windows installer is unsigned. Only the Apple silicon build has had a full desktop test. See the [release notes](https://github.com/kadrab/whisp-releases/releases/tag/v0.4.0) and [SHA-256 checksums](https://github.com/kadrab/whisp-releases/releases/download/v0.4.0/SHA256SUMS.txt).
 
 ## Try it on your own first
 
-1. Pick **English** on the first tour card. This build opens in Turkish on a fresh install.
+1. Choose your interface language on the first tour card. A fresh install opens in English.
 2. In **Settings → Models → Whisper models → Browse**, choose a multilingual model and click **Download & use**.
 3. Turn **System audio** off for this test. Click **Start** and say “Let’s invite 20 customers on Friday.” Click **End** when you see the sentence.
 4. Open **Meetings** with the clock icon and search for “Friday”. You can export the original transcript as a text file.
@@ -41,6 +41,6 @@ The illustrated guide is also available in [Turkish](guides/tr.md).
 
 ## Source and license
 
-This repository hosts downloads and documentation. The [earlier 0.3.0 source archive](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-source.zip) predates the installers above. It does **not** contain all the code used to build them. GitHub’s automatic source archives contain this download repository.
+This repository hosts downloads and documentation. **There is no source archive for 0.4.0.** The [source archive](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-source.zip) belongs to an earlier **0.3.0** build. It does **not** contain the changes in the 0.4.0 installers. GitHub’s automatic source archives contain this download repository.
 
-[GPL-3.0-or-later](LICENSE) · [Third-party notices](https://github.com/kadrab/whisp-releases/releases/download/v0.3.0/Whisp-0.3.0-licenses.zip)
+[GPL-3.0-or-later](LICENSE) · [Third-party notices](https://github.com/kadrab/whisp-releases/releases/download/v0.4.0/Whisp-0.4.0-licenses.zip)

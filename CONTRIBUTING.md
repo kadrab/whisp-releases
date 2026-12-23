@@ -20,4 +20,4 @@ The [English guide](guides/en.md) is the starting point for translations. A corr
 
 Describe the moment when you needed it and what you did instead. For example, “I remembered a deadline but not which meeting it came from” tells me what the app needs to help you find.
 
-The desktop development repository is private for now. Feature requests and reproducible reports belong here. The source ZIP attached to 0.3.0 is from an earlier build, so please don’t use it as the base for app patches.
+The desktop development repository is private for now. Feature requests and reproducible reports belong here. The only public source ZIP belongs to an earlier 0.3.0 build, not to 0.4.0, so please don’t use it as the base for app patches.
